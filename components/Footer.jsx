@@ -99,7 +99,7 @@ function Footer() {
         <p>
           Copyright {new Date().getFullYear()} ©  All rights reserved.
         </p> <div className=' flex items-center gap-4 '>
-          <Link href='https://www.instagram.com/volumeuplogistics?igsh=MXFsaHg3eWlpb2YyeQ==' target='/' className=' flex gap-1'>
+          <Link href='https://www.instagram.com/volumeuplimited?igsh=MTdzajF6bWVoajZ5NA==' target='/' className=' flex gap-1'>
             <Instagram /> instagram
 
           </Link>
